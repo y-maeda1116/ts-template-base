@@ -15,7 +15,7 @@ A cross-platform TypeScript template repository optimized for Node.js tool devel
 
 ## Requirements
 
-- Node.js >= 22.22.1
+- Node.js >= 26
 - npm
 
 ## Setup
