@@ -4,7 +4,7 @@
   "description": "TypeScript template repository for Node.js tool development",
   "type": "module",
   "engines": {
-    "node": ">=22.22.1"
+    "node": ">=26"
   },
   "keywords": [
     "typescript",

@@ -12,8 +12,8 @@ jobs:
     strategy:
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
-        # engines (>=22.22.1) と同様に LTS 22 / 24 と現行 26 を検証する
-        node-version: [22, 24, 26]
+        # engines (>=26) に合わせて Node.js 26 だけを検証する
+        node-version: [26]
     runs-on: ${{ matrix.os }}
     steps:
       - name: Checkout
