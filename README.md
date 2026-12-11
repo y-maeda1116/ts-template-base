@@ -11,7 +11,7 @@ A cross-platform TypeScript template repository optimized for Node.js tool devel
 - Linting with ESLint (flat config)
 - Formatting with Prettier
 - Environment variable validation with Zod
-- CI/CD with GitHub Actions (Ubuntu, Windows)
+- CI/CD with GitHub Actions (Ubuntu)
 
 ## Requirements
 

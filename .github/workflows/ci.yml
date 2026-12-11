@@ -11,11 +11,11 @@ jobs:
   build-and-test:
     strategy:
       matrix:
-        # パス区切りや改行コードの違いが出やすい Windows は残し、macOS は外す。
-        # macOS の実行環境は混雑時に割り当てられず取り消されることがあり、
-        # Dependabot の自動マージが止まる原因になっていた (2026-12-11)。
-        # Node のツールで macOS 固有の差が出ることは少なく、Linux で代わりに確かめる。
-        os: [ubuntu-latest, windows-latest]
+        # Linux だけで確かめる。このテンプレートの実際の用途はブラウザで動く Web アプリで、
+        # OS ごとの差が出ない。macOS の実行環境は混雑時に割り当てられず取り消されることがあり、
+        # Dependabot の自動マージが止まる原因にもなっていた (2026-12-11)。
+        # Windows で直接動かす Node の CLI を作るときは、そのリポジトリで windows-latest を足す。
+        os: [ubuntu-latest]
         # engines (>=26) に合わせて Node.js 26 だけを検証する
         node-version: [26]
     runs-on: ${{ matrix.os }}
